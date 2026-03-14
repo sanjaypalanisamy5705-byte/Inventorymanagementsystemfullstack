@@ -1,0 +1,16 @@
+C:\Users\Sanjay P\Downloads\inventory-management-system (1)\inventory-system\backend\src\main\java\com\inventory\repository\ProductRepository.java
+C:\Users\Sanjay P\Downloads\inventory-management-system (1)\inventory-system\backend\src\main\java\com\inventory\InventoryApplication.java
+C:\Users\Sanjay P\Downloads\inventory-management-system (1)\inventory-system\backend\src\main\java\com\inventory\controller\ProductController.java
+C:\Users\Sanjay P\Downloads\inventory-management-system (1)\inventory-system\backend\src\main\java\com\inventory\controller\AuthController.java
+C:\Users\Sanjay P\Downloads\inventory-management-system (1)\inventory-system\backend\src\main\java\com\inventory\repository\UserRepository.java
+C:\Users\Sanjay P\Downloads\inventory-management-system (1)\inventory-system\backend\src\main\java\com\inventory\dto\ProductDto.java
+C:\Users\Sanjay P\Downloads\inventory-management-system (1)\inventory-system\backend\src\main\java\com\inventory\service\ProductService.java
+C:\Users\Sanjay P\Downloads\inventory-management-system (1)\inventory-system\backend\src\main\java\com\inventory\security\UserDetailsServiceImpl.java
+C:\Users\Sanjay P\Downloads\inventory-management-system (1)\inventory-system\backend\src\main\java\com\inventory\model\User.java
+C:\Users\Sanjay P\Downloads\inventory-management-system (1)\inventory-system\backend\src\main\java\com\inventory\repository\TransactionRepository.java
+C:\Users\Sanjay P\Downloads\inventory-management-system (1)\inventory-system\backend\src\main\java\com\inventory\model\Product.java
+C:\Users\Sanjay P\Downloads\inventory-management-system (1)\inventory-system\backend\src\main\java\com\inventory\controller\TransactionController.java
+C:\Users\Sanjay P\Downloads\inventory-management-system (1)\inventory-system\backend\src\main\java\com\inventory\security\JwtUtils.java
+C:\Users\Sanjay P\Downloads\inventory-management-system (1)\inventory-system\backend\src\main\java\com\inventory\config\SecurityConfig.java
+C:\Users\Sanjay P\Downloads\inventory-management-system (1)\inventory-system\backend\src\main\java\com\inventory\model\Transaction.java
+C:\Users\Sanjay P\Downloads\inventory-management-system (1)\inventory-system\backend\src\main\java\com\inventory\dto\AuthDto.java
